@@ -1,64 +1,95 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Política de Privacidad</title>
+    <title>Política de Privacidad - El Antimetodo Soluciones</title>
     <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            padding: 1rem 2rem;
-            max-width: 800px;
-            margin: 2rem auto;
-            background-color: #f9f9f9;
-            color: #333;
-        }
-        .container {
-            background-color: #fff;
-            padding: 2rem;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
-        h2, h3 {
-            color: #4a148c;
-        }
-        ul {
-            padding-left: 20px;
-        }
+        body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 800px; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; }
+        h1 { border-bottom: 2px solid #1a1a1a; padding-bottom: .5rem; }
+        h2 { margin-top: 2rem; color: #333; }
+        .platform { background: #f9f9f9; border: 1px solid #ddd; border-radius: 8px; padding: 1rem; margin: 1rem 0; }
+        .note { background: #fff3cd; border: 1px solid #ffc107; padding: 1rem; border-radius: 4px; margin: 1rem 0; font-size: .95rem; }
+        a { color: #0066cc; }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h2>Política de Privacidad para El Antimétodo Tracker</h2>
-        <p><strong>Última actualización:</strong> 2025-08-01</p>
-        <p>El Antimétodo Tracker se compromete a proteger tu privacidad. Esta aplicación está diseñada para ser una herramienta personal y comunitaria donde tú tienes el control.</p>
-        
-        <h3>Datos que Recopilamos</h3>
-        <p>Al iniciar sesión con un proveedor como Google, solicitamos acceso a tu dirección de correo electrónico y a tu información de perfil público (nombre y foto de perfil) con el único fin de crear y gestionar tu cuenta dentro de la aplicación.</p>
-        
-        <h3>Uso de Datos</h3>
-        <p>Tu información se utiliza exclusivamente para el funcionamiento de la aplicación:</p>
-        <ul>
-            <li><strong>Perfil de Usuario:</strong> Para crear tu perfil público dentro de la comunidad, donde puedes mostrar tu progreso.</li>
-            <li><strong>Identificación:</strong> Para asociar tus registros de actividad, logros y publicaciones en el feed a tu cuenta.</li>
-            <li><strong>Comunicación:</strong> Ocasionalmente, podríamos usar tu correo electrónico para informarte sobre actualizaciones importantes de la aplicación o de seguridad.</li>
-        </ul>
-        
-        <h3>Almacenamiento y Seguridad de Datos</h3>
-        <p>Tu historial de actividades, perfil y otros datos de la aplicación se almacenan de forma segura en nuestra base de datos, gestionada a través de Supabase. Implementamos las mejores prácticas de seguridad para proteger tu información.</p>
-        
-        <h3>Control del Usuario y Propiedad de los Datos</h3>
-        <p>Creemos firmemente que tus datos te pertenecen. Por ello, te ofrecemos control total:</p>
-        <ul>
-            <li><strong>Exportación:</strong> Puedes exportar una copia completa de todos tus datos en cualquier momento desde la pantalla de <code>Configuración</code>.</li>
-            <li><strong>Eliminación:</strong> Puedes eliminar permanentemente toda tu cuenta y datos asociados desde la <code>Configuración</code>.</li>
-        </ul>
-        
-        <p><strong>No compartimos ni vendemos tus datos personales a terceros bajo ninguna circunstancia.</strong></p>
-        
-        <p>Si tienes alguna pregunta sobre nuestra política de privacidad, no dudes en contactarnos.</p>
+    <h1>Política de Privacidad</h1>
+    <p><strong>Responsable:</strong> El Antimetodo Soluciones</p>
+    <p><strong>Contacto:</strong> <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a></p>
+    <p><strong>Última actualización:</strong> Julio 2026</p>
+
+    <div class="note">
+        <strong>Alcance:</strong> Esta política cubre tres plataformas operadas por El Antimetodo Soluciones: <strong>TRAZZO RECIBO</strong> (trazzoapp.online), <strong>Citalist</strong> (citalist.com) y <strong>El Antimetodo Tracker</strong> (elantimetodo.com).
     </div>
+
+    <h2>1. Principio general</h2>
+    <p>Tus datos son tuyos. No vendemos, alquilamos ni compartimos tu información personal con terceros para fines comerciales. Solo usamos lo necesario para que las herramientas funcionen.</p>
+
+    <h2>2. Qué datos recopilamos por plataforma</h2>
+
+    <div class="platform">
+        <h3>📄 TRAZZO RECIBO</h3>
+        <ul>
+            <li><strong>Recibos:</strong> Se generan 100% en tu navegador (localStorage). Nosotros <strong>no vemos ni guardamos</strong> tus clientes, conceptos, precios ni datos fiscales.</li>
+            <li><strong>Cuenta (Free/Pro):</strong> Solo email, ID de usuario y tipo de plan (vía Supabase Auth).</li>
+            <li><strong>Pagos Pro:</strong> Procesados por Stripe. No guardamos tarjetas ni datos bancarios.</li>
+        </ul>
+    </div>
+
+    <div class="platform">
+        <h3>📅 Citalist</h3>
+        <ul>
+            <li><strong>Modo Invitado (gratis):</strong> Todo en localStorage de tu navegador. No tenemos acceso. Eres responsable de respaldar.</li>
+            <li><strong>Cuenta registrada:</strong> Citas y clientes se sincronizan en Supabase (con Row Level Security: solo tú ves tus datos).</li>
+            <li><strong>Pagos (Premium/Lifetime):</strong> Vía Stripe. No vemos tu tarjeta.</li>
+            <li><strong>WhatsApp:</strong> Generamos enlaces <code>wa.me</code>; tú envías el mensaje. No somos afiliados a Meta/WhatsApp.</li>
+        </ul>
+    </div>
+
+    <div class="platform">
+        <h3>📊 El Antimetodo Tracker</h3>
+        <ul>
+            <li><strong>Cuenta:</strong> Login con Google (email, nombre, foto) vía Supabase.</li>
+            <li><strong>Actividad:</strong> Hábitos, rachas, logros, posts en feed — guardados en Supabase.</li>
+            <li><strong>Control total:</strong> En Configuración puedes <strong>exportar</strong> o <strong>eliminar</strong> toda tu cuenta y datos cuando quieras.</li>
+        </ul>
+    </div>
+
+    <h2>3. Proveedores que usamos (y por qué)</h2>
+    <ul>
+        <li><strong>Supabase:</strong> Autenticación, base de datos, almacenamiento (EE. UU./UE, cláusulas estándar).</li>
+        <li><strong>Stripe:</strong> Pagos (certificado PCI DSS Nivel 1).</li>
+        <li><strong>Vercel/Netlify:</strong> Hospedaje web.</li>
+        <li><strong>Resend/Zoho:</strong> Emails transaccionales y soporte.</li>
+    </ul>
+
+    <h2>4. Seguridad básica</h2>
+    <ul>
+        <li>HTTPS en todo (TLS 1.2+).</li>
+        <li>Aislamiento de datos por usuario (RLS en Supabase).</li>
+        <li>No almacenamos datos de tarjeta (delegado a Stripe).</li>
+    </ul>
+
+    <h2>5. Tus derechos (LFPDPPP México)</h2>
+    <p>Puedes solicitar en cualquier momento: <strong>acceso, rectificación, cancelación u oposición</strong> (derechos ARCO) escribiendo a <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a>. Responderemos en los plazos que marca la ley.</p>
+
+    <h2>6. Conservación</h2>
+    <ul>
+        <li>Datos locales (localStorage): hasta que tú los borres o limpies caché.</li>
+        <li>Datos en cuenta (Supabase): mientras la cuenta esté activa; al borrar cuenta, se eliminan en ≤ 30 días (backups excluidos).</li>
+        <li>Datos de pago (Stripe): según obligaciones fiscales/legales de Stripe.</li>
+    </ul>
+
+    <h2>7. Menores de edad</h2>
+    <p>Nuestros servicios no están dirigidos a menores de 18 años. No recopilamos intencionadamente sus datos.</p>
+
+    <h2>8. Cambios</h2>
+    <p>Si hay cambios materiales, actualizaremos la fecha arriba y publicaremos la nueva versión aquí.</p>
+
+    <hr style="margin: 2rem 0;">
+    <p style="font-size: .9rem; color: #666; text-align: center;">
+        El Antimetodo Soluciones · México · <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a>
+    </p>
 </body>
 </html>
