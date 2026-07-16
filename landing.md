@@ -84,13 +84,11 @@ permalink: /landing/
           <li>✅ Blog completo: método de 4 etapas (preparación → inmersión → freeflow → producción)</li>
           <li>✅ Guías por idioma: inglés, japonés, coreano, alemán...</li>
           <li>✅ Rutinas de inmersión extrema + flashcards (Anki/FSRS)</li>
-          <li>✅ <strong>Tracker gratis:</strong> hábitos, rachas, logs, exportar/borrar todo</li>
+          <li>✅ Tracker gratis: hábitos, rachas, logs, exportar/borrar todo</li>
           <li>✅ Sin gamificación tóxica, sin streaks que te esclavizan</li>
-          <li>✅ Tus datos: localStorage + Supabase opcional (tú eliges)</li>
         </ul>
         <div class="card-pricing">
           <span class="price">Gratis</span>
-          <span class="period">para siempre</span>
         </div>
         <a href="https://elantimetodo.com" target="_blank" rel="noopener" class="card-cta">
           <span>Ver el método</span>
@@ -135,7 +133,8 @@ permalink: /landing/
 
 .landing-logo {
   width: 72px;
-  height: 72px;
+  max-width: 100%;
+  height: auto;
   border-radius: 12px;
   object-fit: cover;
   margin-bottom: 1rem;
@@ -195,7 +194,8 @@ permalink: /landing/
 
 .card-logo {
   width: 64px;
-  height: 64px;
+  max-width: 100%;
+  height: auto;
   border-radius: 12px;
   object-fit: contain;
   background: #fafafa;
