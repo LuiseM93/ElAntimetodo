@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "El Antimetodo — Ecosistema de autonomía"
-description: "Tres herramientas, un mismo principio: tu control, tu ritmo, tu libertad. TRAZZO RECIBO, Citalist y El Antimetodo Tracker."
+description: "Cuatro herramientas, un mismo principio: tu control, tu ritmo, tu libertad. TRAZZO RECIBO, Citalist, El Antimetodo Tracker y ProformaFlow."
 permalink: /landing/
 ---
 
@@ -11,7 +11,7 @@ permalink: /landing/
     <div class="landing-brand">
       <img src="{{ '/assets/logo.png' | relative_url }}" alt="El Antimetodo" class="landing-logo">
       <h1 class="landing-title">Ecosistema de autonomía</h1>
-      <p class="landing-subtitle">Tres herramientas independientes. Un mismo principio: <strong>tus datos, tu control, tu ritmo.</strong></p>
+      <p class="landing-subtitle">Cuatro herramientas independientes. Un mismo principio: <strong>tus datos, tu control, tu ritmo.</strong></p>
     </div>
   </section>
 
@@ -92,6 +92,33 @@ permalink: /landing/
         </div>
         <a href="https://elantimetodo.com" target="_blank" rel="noopener" class="card-cta">
           <span>Ver el método</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+        </a>
+      </div>
+    </article>
+
+    <!-- PROFORMAFLOW -->
+    <article class="landing-card" data-platform="proformaflow">
+      <div class="card-logo">
+        <img src="https://proformaflow.app/assets/proforma.png" alt="ProformaFlow" loading="lazy">
+      </div>
+      <div class="card-content">
+        <h2 class="card-name">PROFORMAFLOW</h2>
+        <p class="card-tagline">Documentos de exportación para FedEx, UPS, DHL</p>
+        <ul class="card-features">
+          <li>✅ Proforma invoices, commercial invoices, packing lists</li>
+          <li>✅ Incoterms 2020 + HS codes + carrier-ready PDFs</li>
+          <li>✅ Sin marca de agua en plan Pro</li>
+          <li>✅ Configuraciones de empresa (logo, defaults)</li>
+          <li>✅ Stripe billing (Free/Pro/Business)</li>
+          <li>✅ Datos NO almacenados (PDF descargados inmediatamente)</li>
+        </ul>
+        <div class="card-pricing">
+          <span class="price">Free</span>
+          <span class="period">3 documentos/mes · Pro $49/mes · Business $149/mes</span>
+        </div>
+        <a href="https://proformaflow.app" target="_blank" rel="noopener" class="card-cta">
+          <span>Ir a ProformaFlow</span>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
         </a>
       </div>
