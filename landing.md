@@ -100,7 +100,7 @@ permalink: /landing/
     <!-- PROFORMAFLOW -->
     <article class="landing-card" data-platform="proformaflow">
       <div class="card-logo">
-        <img src="https://proformaflow.app/assets/proforma.png" alt="ProformaFlow" loading="lazy">
+        <img src="/assets/proforma.png" alt="ProformaFlow" loading="lazy">
       </div>
       <div class="card-content">
         <h2 class="card-name">PROFORMAFLOW</h2>
@@ -212,6 +212,7 @@ permalink: /landing/
   display: flex;
   flex-direction: column;
   transition: box-shadow 0.2s ease, border-color 0.2s ease;
+  overflow: hidden;
 }
 
 .landing-card:hover {
@@ -221,14 +222,24 @@ permalink: /landing/
 
 .card-logo {
   width: 64px;
-  max-width: 100%;
-  height: auto;
-  border-radius: 12px;
-  object-fit: contain;
+  height: 64px;
+  margin: 0 auto 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   background: #fafafa;
   border: 1px solid #e8e8e8;
+  border-radius: 12px;
   padding: 8px;
-  margin: 0 auto 1.25rem;
+}
+
+.card-logo img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
 }
 
 .card-content {
@@ -261,6 +272,8 @@ permalink: /landing/
   margin: 0 0 1.5rem;
   text-align: left;
   flex: 1;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
 }
 
 .card-features li {
@@ -271,6 +284,9 @@ permalink: /landing/
   margin: 0;
   border-bottom: 1px solid #f3f4f6;
   line-height: 1.5;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  overflow: hidden;
 }
 
 .card-features li:last-child {
@@ -401,22 +417,27 @@ permalink: /landing/
   .landing-page {
     padding: 1.5rem 1rem;
   }
-  
+
   .landing-hero {
     padding: 2rem 1rem 1.5rem;
   }
-  
+
   .landing-logo {
     width: 60px;
     height: 60px;
   }
-  
+
   .landing-grid {
     grid-template-columns: 1fr;
   }
-  
+
   .landing-card {
     padding: 1.5rem 1.25rem;
+  }
+
+  .card-logo {
+    width: 56px;
+    height: 56px;
   }
 }
 </style>
