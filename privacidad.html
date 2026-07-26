@@ -31,19 +31,23 @@
     <div class="platform">
         <h3>📄 TRAZZO RECIBO</h3>
         <ul>
-            <li><strong>Recibos:</strong> Se generan 100% en tu navegador (localStorage). Nosotros <strong>no vemos ni guardamos</strong> tu información de recibos.</li>
-            <li><strong>Empresa:</strong> Guardamos tu RFC, nombre, dirección, logo y configuraciones de tu empresa en Supabase.</li>
-            <li><strong>Pagos:</strong> Stripe procesa tarjetas. No guardamos datos de tarjetas.</li>
-            <li><strong>Localización:</strong> No usamos GPS.</li>
+            <li><strong>Recibos:</strong> Se generan 100% en tu navegador (localStorage). Nosotros <strong>no vemos ni guardamos</strong> ningún dato de recibos (clientes, productos, precios).</li>
+            <li><strong>Cuenta:</strong> Guardamos TU email, ID de usuario y estado de plan (Free/Pro) en Supabase SOLO para autenticación.</li>
+            <li><strong>Nurture emails:</strong> Si marcas "Enviarme tips para cobrar mejor", guardamos TU email en Supabase para enviarte 7 emails educativos (21 días). Cada email tiene botón de cancelar suscripción.</li>
+            <li><strong>Email del cliente:</strong> SOLO se usa para enviarle el PDF. NO se guarda, NO recibe marketing.</li>
+            <li><strong>Pagos:</strong> Stripe procesa pagos. No guardamos datos de tarjetas.</li>
+            <li><strong>NO guardamos:</strong> RFC, nombre, dirección, logo, configuraciones de empresa. Todo eso se queda en tu navegador.</li>
         </ul>
     </div>
 
     <div class="platform">
         <h3>📅 Citalist</h3>
         <ul>
-            <li><strong>Versiones Guest:</strong> Todo se guarda en tu dispositivo (IndexedDB). No enviamos nada a servidores.</li>
-            <li><strong>Cuentas en la nube:</strong> Citas, recordatorios y datos de contacto en Supabase. Email y password hash.</li>
-            <li><strong>WhatsApp:</strong> Solo generamos enlaces wa.me. No accedemos a tus chats ni contactos.</li>
+            <li><strong>Versión Invitada (Gratuita):</strong> Todos tus datos (citas, clientes, plantillas) se almacenan 100% en tu dispositivo (LocalStorage). No enviamos nada a servidores.</li>
+            <li><strong>Cuentas registradas (Nube):</strong> Si creas cuenta gratuita o de pago, tus citas y clientes se sincronizan y guardan en Supabase. Usamos Row Level Security para que solo tú accedas.</li>
+            <li><strong>Datos guardados en nube:</strong> Email (autenticación), citas, clientes, plantillas, recordatorios.</li>
+            <li><strong>Datos NO guardados en nube:</strong> Password (hash), datos de tarjeta.</li>
+            <li><strong>WhatsApp:</strong> Solo generamos enlaces wa.me. No accedemos a tus chats ni contactos de WhatsApp.</li>
             <li><strong>Pagos:</strong> Stripe procesa suscripciones mensuales y lifetime. No guardamos tarjetas.</li>
         </ul>
     </div>
@@ -63,6 +67,8 @@
         <ul>
             <li><strong>Documentos:</strong> Generación en tiempo real. NO guardamos los PDFs en nuestros servidores. Debes descargar y respaldarlos.</li>
             <li><strong>Datos de envío:</strong> Información de shipper, consignee, productos, Incoterms, HS codes y carrier en Supabase mientras tu cuenta está activa.</li>
+            <li><strong>Perfil de cuenta:</strong> Email (autenticación), nombre, teléfono, notificaciones.</li>
+            <li><strong>Configuraciones:</strong> Nombre de empresa, dirección, tax ID, logo, moneda default, Incoterm default.</li>
             <li><strong>Pagos:</strong> Stripe procesa suscripciones mensuales (Free/Pro/Business). No guardamos tarjetas.</li>
             <li><strong>Email:</strong> Magic link para autenticación, billing y nurture emails (puedes darte de baja).</li>
         </ul>
@@ -102,12 +108,12 @@
 
     <h2>6. Cuánto tiempo guardamos tus datos</h2>
     <ul>
-        <li><strong>TRAZZO RECIBO:</strong> Mientras tu cuenta existe + 30 días post-borrado</li>
-        <li><strong>Citalist:</strong> Mientras tu cuenta existe + 30 días post-borrado (Guest = tu dispositivo)</li>
-        <li><strong>El Antimetodo Tracker:</strong> Mientras tu cuenta existe + 30 días post-borrado</li>
-        <li><strong>ProformaFlow:</strong> Mientras tu cuenta existe + 30 días post-borrado (PDFs NO se guardan)</li>
-        <li><strong>Registros de pago (Stripe):</strong> 5 años (obligación fiscal)</li>
-        <li><strong>Logs de servidor:</strong> 90 días máximo</li>
+        <li><strong>TRAZZO RECIBO:</strong> Mientras tu cuenta existe + 30 días post-borrado. Recibos = tu navegador (localStorage).</li>
+        <li><strong>Citalist:</strong> Mientras tu cuenta existe + 30 días post-borrado (Versión Invitada = tu dispositivo).</li>
+        <li><strong>El Antimetodo Tracker:</strong> Mientras tu cuenta existe + 30 días post-borrado.</li>
+        <li><strong>ProformaFlow:</strong> Mientras tu cuenta existe + 30 días post-borrado (PDFs NO se guardan).</li>
+        <li><strong>Registros de pago (Stripe):</strong> 5 años (obligación fiscal).</li>
+        <li><strong>Logs de servidor:</strong> 90 días máximo.</li>
     </ul>
 
     <h2>7. Menores de edad</h2>
