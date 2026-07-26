@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service - El Antimetodo Soluciones</title>
+    <title>Términos de Servicio / Terms of Service - El Antimetodo Soluciones</title>
     <style>
         body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 800px; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; }
         h1 { border-bottom: 2px solid #1a1a1a; padding-bottom: .5rem; }
@@ -11,9 +11,11 @@
         .platform { background: #f9f9f9; border: 1px solid #ddd; border-radius: 8px; padding: 1rem; margin: 1rem 0; }
         .warn { background: #f8d7da; border: 1px solid #f5c6cb; padding: 1rem; border-radius: 4px; margin: 1rem 0; color: #721c24; }
         a { color: #0066cc; }
+        .lang-divider { border-top: 3px solid #1a1a1a; margin: 3rem 0; padding-top: 2rem; }
     </style>
 </head>
 <body>
+    <!-- ENGLISH VERSION (ProformaFlow - Global clients) -->
     <h1>Terms of Service</h1>
     <p><strong>El Antimetodo Soluciones</strong> · Mexico</p>
     <p><strong>Contact:</strong> <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a></p>
@@ -25,82 +27,80 @@
     <div class="platform"><strong>TRAZZO RECIBO:</strong> Receipt generator in browser. Free plan (with watermark) and Pro plan ($99 MXN one-time payment, access while service exists, no watermark).</div>
     <div class="platform"><strong>Citalist:</strong> Appointment scheduler + WhatsApp reminders (wa.me links). Guest version (local), cloud accounts, Premium ($99 MXN/mes) and Lifetime ($499 MXN one-time payment).</div>
     <div class="platform"><strong>El Antimetodo Tracker:</strong> Habit tracking and community. Free for now.</div>
-    <div class="platform"><strong>ProformaFlow:</strong> Export document generator (proforma invoices, commercial invoices, packing lists) for FedEx, UPS, DHL. Free (3 documents/month), Pro ($49 USD/mes), Business ($149 USD/mes). PDFs downloaded, NOT stored on servers.</div>
+    <div class="platform"><strong>ProformaFlow:</strong> Export documents for FedEx, UPS, DHL. Free plan (3 documents/month), Pro ($49 USD/month) and Business ($149 USD/month). Generated documents are downloaded, NOT stored on servers.</div>
 
-    <h2>2. Your responsibilities</h2>
-
-    <div class="warn">
-        <strong>CRITICAL:</strong> You are responsible for all data you enter. We are not liable for errors, incorrect information, or legal issues arising from your use of these tools.
-    </div>
-
+    <h2>2. Account and subscription</h2>
     <ul>
-        <li>Ensure all information you enter is accurate and legal</li>
-        <li>Do not use these services for illegal activities (fraud, tax evasion, prohibited trade)</li>
-        <li>Backup your data where applicable (receipts, appointments, documents)</li>
-        <li>Protect your account credentials</li>
-        <li>Respect applicable laws in your jurisdiction</li>
+        <li>You are responsible for all activity on your account</li>
+        <li>Provide accurate information when registering</li>
+        <li>Keep your password secure (we use magic link auth)</li>
+        <li>Subscriptions auto-renew monthly unless cancelled</li>
+        <li>You can cancel anytime from your account or Stripe Billing Portal</li>
+        <li>Prices may change with 30 days notice for existing subscribers</li>
+        <li>If we raise the price, you can cancel without penalty</li>
     </ul>
 
-    <h2>3. Data and backups</h2>
-
-    <h3>TRAZZO RECIBO:</h3>
-    <p>Receipts are stored in your browser (localStorage). We do NOT see or store them. If you clear browser cache or change device, you lose them. Backup to PDF or print.</p>
-
-    <h3>Citalist:</h3>
-    <p>Guest version stores data in your browser (IndexedDB). Cloud version stores in Supabase. We are not responsible for data loss from browser clearing or device changes.</p>
-
-    <h3>El Antimetodo Tracker:</h3>
-    <p>Habit data is stored in Supabase. We perform automated backups, but you should export your data periodically.</p>
-
-    <h3>ProformaFlow:</h3>
+    <h2>3. Limitation of liability</h2>
     <div class="warn">
-        <strong>CRITICAL:</strong> PDF documents are NOT stored on our servers. They are generated and delivered to your browser. You must download and save them immediately. If you lose a PDF, we cannot recover it.
+        <strong>For free plan users:</strong>
+        Our liability is $0. We offer no compensation for losses, damages, or service interruptions for free services.
     </div>
-
-    <h2>4. Payments and subscriptions</h2>
-
-    <h3>One-time payments (TRAZZO RECIBO, Citalist Lifetime):</h3>
+    <div class="warn">
+        <strong>For paid plan users:</strong>
+        Our maximum liability is equal to the amount you paid for THAT platform in the last 12 months, or $100 USD, whichever is less.
+    </div>
+    <p>For example:</p>
     <ul>
-        <li>You pay once and have access while the service exists</li>
-        <li>We do NOT promise "forever" or perpetual access</li>
-        <li>If we shut down the service, we will provide 30 days notice, prorated refund, and data export</li>
+        <li>If you paid $49 USD/month for ProformaFlow for 12 months ($588 total), our maximum liability is $100 USD (because $100 is less than $588).</li>
+        <li>If you paid $99 MXN for TRAZZO RECIBO (one-time payment, ~$5 USD), our maximum liability is $5 USD.</li>
+        <li>If you paid $499 MXN for Citalist Lifetime (one-time payment, ~$25 USD), our maximum liability is $25 USD.</li>
+        <li>If you paid $1,788 USD for ProformaFlow Business for 12 months, our maximum liability is $100 USD (because $100 is less than $1,788).</li>
+    </ul>
+    <p><strong>What we do NOT cover:</strong> Loss of local data, incorrect documents due to your erroneous data, carrier/customs rejections, tax/legal issues, indirect damages (lost sales, business opportunities).</p>
+
+    <div class="warn">
+        <strong>PROFORMAFLOW DISCLAIMER:</strong>
+    </div>
+    <p>The software is provided "as is" and "as available," without warranties of any kind, whether express, implied, statutory, or otherwise. ProformaFlow makes no warranties, representations, or guarantees regarding the accuracy, completeness, reliability, fitness for a particular purpose, or non-infringement of the software, generated documents, or any output produced.</p>
+    <p>ProformaFlow is a document formatting and data-mapping automation tool. It does not provide legal advice, customs brokerage services, international trade consulting, or any professional advisory services. The software merely structures user-provided data into standardized document layouts aligned with common carrier and customs formats.</p>
+    <p>The user is solely and completely responsible for verifying the accuracy, truthfulness, legal compliance, and regulatory fulfillment of all data entered into the system and all documents generated by the software before presenting them to any customs authority, carrier, or third party in any jurisdiction worldwide.</p>
+    <p>ProformaFlow accepts zero liability for any financial losses, cargo holds, detentions, fines, penalties, sanctions, delays, rejections, inspections, seizures, or any other damages—direct, indirect, incidental, consequential, special, or punitive—arising from or related to the use, misuse, or reliance on documents generated by this software. This limitation applies to the fullest extent permitted by applicable law.</p>
+    <p>By using this software, you acknowledge that final customs acceptance and clearance remain entirely at the discretion of the relevant border authorities and carriers. ProformaFlow cannot guarantee, ensure, or certify successful customs entry or regulatory compliance in any country.</p>
+
+    <h2>4. Acceptable use</h2>
+    <p>You agree NOT to:</p>
+    <ul>
+        <li>Use services for illegal or fraudulent purposes</li>
+        <li>Generate documents with false or illegal data (ProformaFlow)</li>
+        <li>Export/import prohibited items (ProformaFlow)</li>
+        <li>Violate export/import laws (ProformaFlow)</li>
+        <li>Generate false receipts for tax evasion (TRAZZO RECIBO)</li>
+        <li>Send spam or unwanted messages via WhatsApp links (Citalist)</li>
+        <li>Upload viruses or malware</li>
+        <li>Attempt to hack or damage our servers</li>
+        <li>Resell or redistribute access without permission</li>
     </ul>
 
-    <h3>Monthly subscriptions (Citalist Premium, ProformaFlow Pro/Business):</h3>
+    <h2>5. No warranties</h2>
+    <p>Services are provided "as is" and "as available." We do not guarantee:</p>
     <ul>
-        <li>Charged automatically each month via Stripe</li>
-        <li>Cancel anytime from Stripe Billing Portal</li>
-        <li>Access continues until the end of your current billing period</li>
-        <li>No refunds for months already used</li>
+        <li>Uninterrupted or error-free operation</li>
+        <li>Accuracy of HS codes (ProformaFlow)</li>
+        <li>Carrier format compatibility (ProformaFlow)</li>
+        <li>WhatsApp message delivery (Citalist)</li>
+        <li>Device compatibility (TRAZZO RECIBO PWA)</li>
+        <li>We reserve the right to suspend, modify, or discontinue services at any time</li>
     </ul>
 
-    <h3>Refund policy:</h3>
-    <p>We only issue refunds for <strong>technical failures lasting more than 72 hours</strong>. Contact <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a> with evidence (screenshots, error messages). We do not refund for change of mind or user error.</p>
-
-    <h2>5. No warranties (AS IS)</h2>
-    <div class="warn">
-        <strong>READ THIS:</strong> All services are provided "AS IS" without warranties of any kind. We do NOT guarantee:
-        <ul>
-            <li>100% uptime or continuous availability</li>
-            <li>Absence of errors or bugs</li>
-            <li>That generated documents satisfy customs requirements in all countries</li>
-            <li>That WhatsApp reminders will always be delivered</li>
-            <li>That habit streak data will never be lost</li>
-        </ul>
-    </div>
-
-    <h2>6. Limitation of liability</h2>
-    <div class="warn">
-        <strong>Our total liability is LIMITED:</strong>
-        <ul>
-            <li>We are NOT responsible for lost data (receipts, appointments, PDFs you didn't backup)</li>
-            <li>We are NOT responsible for incorrect documents due to your data errors</li>
-            <li>We are NOT responsible for carrier rejections, customs issues, or shipping delays</li>
-            <li>We are NOT responsible for missed appointments or failed WhatsApp deliveries</li>
-            <li>We are NOT responsible for indirect damages (lost sales, lost opportunities, business interruption)</li>
-        </ul>
-        <p><strong>Our maximum liability to you is the amount you paid us in the previous 12 months, or $100 USD, whichever is less.</strong></p>
-    </div>
+    <h2>6. Data retention and deletion</h2>
+    <ul>
+        <li><strong>TRAZZO RECIBO:</strong> Receipts stored in your browser only. We do NOT store them. Delete browser data = receipts gone. We delete account data 30 days after account deletion.</li>
+        <li><strong>Citalist:</strong> Guest version = local storage. Cloud accounts = data stored in Supabase while account exists. We delete account data 30 days after deletion.</li>
+        <li><strong>El Antimetodo Tracker:</strong> Habits and progress stored in Supabase. We delete account data 30 days after deletion.</li>
+        <li><strong>ProformaFlow:</strong> PDF documents are downloaded, NOT stored on servers. You are responsible for backing them up. We delete account data 30 days after deletion.</li>
+        <li>We keep payment records for 5 years (tax requirement).</li>
+        <li>Server logs are deleted after 90 days.</li>
+    </ul>
 
     <h2>7. Intellectual property</h2>
 
@@ -139,6 +139,82 @@
         <li>Your activity is harmful to the platform or other users</li>
     </ul>
 
+    <h2>10. Service changes and shutdowns</h2>
+
+    <h3>Changes that don't affect your plan:</h3>
+    <ul>
+        <li>New features and improvements</li>
+        <li>New templates (TRAZZO RECIBO, ProformaFlow)</li>
+        <li>Performance enhancements</li>
+    </ul>
+
+    <h3>Changes that affect your plan:</h3>
+    <ul>
+        <li>30 days advance notice by email</li>
+        <li>Option to cancel with prorated refund</li>
+        <li>Option to migrate to a new plan if available</li>
+    </ul>
+
+    <h3>If we shut down the service:</h3>
+    <ul>
+        <li>30 days advance notice by email</li>
+        <li>Prorated refund for current billing period (subscriptions)</li>
+        <li>Data export download (where applicable)</li>
+        <li>NO lifetime access or perpetual service guaranteed</li>
+    </ul>
+
+    <h2>11. Dispute resolution</h2>
+
+    <h3>Contact us first:</h3>
+    <p>Email <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a> with:</p>
+    <ul>
+        <li>Clear description of the problem</li>
+        <li>Evidence or documentation</li>
+        <li>What you're asking us to do</li>
+    </ul>
+    <p>We respond within 5 business days.</p>
+
+    <h3>Governing law:</h3>
+    <p><strong>These Terms are governed by the laws of Mexico.</strong> Any disputes will be resolved in the courts of Mexico.</p>
+
+    <h2>12. Entire agreement</h2>
+    <p>These Terms constitute the entire agreement between you and El Antimetodo Soluciones regarding the use of our services.</p>
+
+    <h2>13. Contact</h2>
+    <p>For questions about these Terms, disputes, or legal matters:</p>
+    <ul>
+        <li>Email: <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a></li>
+        <li>Subject: "Legal - [Your Email]"</li>
+    </ul>
+
+    <!-- LANGUAGE DIVIDER -->
+    <div class="lang-divider"></div>
+
+    <!-- SPANISH VERSION (Trazzo/Citalist - Spanish clients) -->
+    <h1>Términos de Servicio</h1>
+    <p><strong>El Antimetodo Soluciones</strong> · México</p>
+    <p><strong>Contacto:</strong> <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a></p>
+    <p><strong>Última actualización:</strong> Enero 2026</p>
+
+    <p>Al utilizar <strong>TRAZZO RECIBO</strong> (trazzoapp.online), <strong>Citalist</strong> (citalist.com), <strong>El Antimetodo Tracker</strong> (elantimetodo.com) o <strong>ProformaFlow</strong> (proformaflow.app), aceptas estos términos. Si no estás de acuerdo, no uses los servicios.</p>
+
+    <h2>1. Qué proporcionamos</h2>
+    <div class="platform"><strong>TRAZZO RECIBO:</strong> Generador de recibos en navegador. Plan Free (con marca de agua) y Plan Pro ($99 MXN pago único, acceso mientras exista el servicio, sin marca de agua).</div>
+    <div class="platform"><strong>Citalist:</strong> Agenda de citas + recordatorios por WhatsApp (enlaces wa.me). Versión Invitada (local), cuenta en la nube, Premium ($99 MXN/mes) y Lifetime ($499 MXN pago único).</div>
+    <div class="platform"><strong>El Antimetodo Tracker:</strong> Seguimiento de hábitos y comunidad. Gratis por ahora.</div>
+    <div class="platform"><strong>ProformaFlow:</strong> Documentos de exportación para FedEx, UPS, DHL. Plan Free (3 documentos/mes), Pro ($49 USD/mes) y Business ($149 USD/mes). Documentos generados se descargan, NO se guardan en servidores.</div>
+
+    <h2>2. Cuenta y suscripción</h2>
+    <ul>
+        <li>Eres responsable de toda la actividad en tu cuenta</li>
+        <li>Proporciona información precisa al registrarte</li>
+        <li>Mantén tu contraseña segura (usamos auth con magic link)</li>
+        <li>Las suscripciones se renuevan automáticamente mensualmente a menos que canceles</li>
+        <li>Puedes cancelar en cualquier momento desde tu cuenta o Portal de Billing de Stripe</li>
+        <li>Los precios pueden cambiar con 30 días de aviso para suscriptores existentes</li>
+        <li>Si subimos el precio, puedes cancelar sin penalización</li>
+    </ul>
+
     <h2>3. Limitación de responsabilidad</h2>
     <div class="warn">
         <strong>Para usuarios de planes gratuitos:</strong>
@@ -166,7 +242,79 @@
     <p>ProformaFlow acepta CERO responsabilidad por cualquier pérdida financiera, retención de carga, detenciones, multas, sanciones, retrasos, rechazos, inspecciones, incautaciones o cualquier otro daño—directo, indirecto, incidental, consecuente, especial o punitivo—que surja o esté relacionado con el uso, mal uso o dependencia de documentos generados por este software. Esta limitación se aplica en la mayor medida permitida por la ley aplicable.</p>
     <p>Al usar este software, reconoce que la aceptación y liberación final de aduanas permanece enteramente a discreción de las autoridades fronterizas y transportistas pertinentes. ProformaFlow NO puede garantizar, asegurar ni certificar la entrada exitosa a aduanas o el cumplimiento regulatorio en ningún país.</p>
 
-    <h2>11. Cambios al servicio y cierres</h2>
+    <h2>4. Uso aceptable</h2>
+    <p>Acuerdas NO:</p>
+    <ul>
+        <li>Usar los servicios para fines ilegales o fraudulentos</li>
+        <li>Generar documentos con datos falsos o ilegales (ProformaFlow)</li>
+        <li>Exportar/importar artículos prohibidos (ProformaFlow)</li>
+        <li>Violar leyes de exportación/importación (ProformaFlow)</li>
+        <li>Generar recibos falsos para evasión fiscal (TRAZZO RECIBO)</li>
+        <li>Enviar spam o mensajes no deseados por enlaces WhatsApp (Citalist)</li>
+        <li>Subir virus o malware</li>
+        <li>Intentar hackear o dañar nuestros servidores</li>
+        <li>Re vender o redistribuir acceso sin permiso</li>
+    </ul>
+
+    <h2>5. Sin garantías</h2>
+    <p>Los servicios se proporcionan "tal cual" y "según disponibilidad". No garantizamos:</p>
+    <ul>
+        <li>Operación ininterrumpida o sin errores</li>
+        <li>Precisión de códigos HS (ProformaFlow)</li>
+        <li>Compatibilidad de formato con carriers (ProformaFlow)</li>
+        <li>Entrega de mensajes WhatsApp (Citalist)</li>
+        <li>Compatibilidad de dispositivos (TRAZZO RECIBO PWA)</li>
+        <li>Nos reservamos el derecho de suspender, modificar o discontinuar los servicios en cualquier momento</li>
+    </ul>
+
+    <h2>6. Retención y eliminación de datos</h2>
+    <ul>
+        <li><strong>TRAZZO RECIBO:</strong> Los recibos se almacenan solo en tu navegador. NO los almacenamos. Borrar datos del navegador = recibos perdidos. Eliminamos datos de cuenta 30 días después de eliminar la cuenta.</li>
+        <li><strong>Citalist:</strong> Versión Invitada = almacenamiento local. Cuentas en nube = datos almacenados en Supabase mientras la cuenta existe. Eliminamos datos de cuenta 30 días después de eliminar la cuenta.</li>
+        <li><strong>El Antimetodo Tracker:</strong> Hábitos y progreso almacenados en Supabase. Eliminamos datos de cuenta 30 días después de eliminar la cuenta.</li>
+        <li><strong>ProformaFlow:</strong> Los documentos PDF se descargan, NO se almacenan en servidores. Eres responsable de respaldarlos. Eliminamos datos de cuenta 30 días después de eliminar la cuenta.</li>
+        <li>Mantenemos registros de pagos por 5 años (requisito fiscal).</li>
+        <li>Los registros del servidor se eliminan después de 90 días.</li>
+    </ul>
+
+    <h2>7. Propiedad intelectual</h2>
+
+    <h3>Lo que nos pertenece:</h3>
+    <ul>
+        <li>Código de plataforma, algoritmos, diseño y UI/UX</li>
+        <li>Marcas "El Antimetodo," "TRAZZO RECIBO," "Citalist," "El Antimetodo Tracker" y "ProformaFlow"</li>
+        <li>Plantillas de documentos y base de datos de códigos HS (ProformaFlow)</li>
+    </ul>
+
+    <h3>Lo que te pertenece:</h3>
+    <ul>
+        <li>Los recibos que generas (TRAZZO RECIBO)</li>
+        <li>Datos de citas y recordatorios que creas (Citalist)</li>
+        <li>Progreso y rachas de hábitos que rastreas (El Antimetodo Tracker)</li>
+        <li>Documentos PDF que generas (ProformaFlow)</li>
+        <li>Tus datos personales y preferencias</li>
+    </ul>
+
+    <h2>8. Indemnización</h2>
+    <p>Acuerdas indemnizarnos y mantenernos indemnes de cualquier reclamo, daño, pérdida, costo o gasto que surja de:</p>
+    <ul>
+        <li>Tu uso indebido de nuestros servicios</li>
+        <li>Documentos o datos generados con información falsa o ilegal</li>
+        <li>Violaciones de leyes de exportación/importación (ProformaFlow)</li>
+        <li>Violaciones de leyes fiscales locales (recibos)</li>
+        <li>Infracción de derechos de terceros</li>
+    </ul>
+
+    <h2>9. Terminación de cuenta</h2>
+    <p>Podemos suspender o terminar tu cuenta si:</p>
+    <ul>
+        <li>Violas estos Términos de Servicio</li>
+        <li>Usas los servicios de manera fraudulenta o ilegal</li>
+        <li>No pagas tu suscripción</li>
+        <li>Tu actividad es dañina para la plataforma u otros usuarios</li>
+    </ul>
+
+    <h2>10. Cambios al servicio y cierres</h2>
 
     <h3>Cambios que no afectan tu plan:</h3>
     <ul>
@@ -190,28 +338,28 @@
         <li>NO ofrecemos acceso vitalicio ni servicio perpetuo garantizado</li>
     </ul>
 
-    <h2>12. Resolución de disputas</h2>
+    <h2>11. Resolución de disputas</h2>
 
-    <h3>Contact us first:</h3>
-    <p>Email <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a> with:</p>
+    <h3>Contáctanos primero:</h3>
+    <p>Envía email a <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a> con:</p>
     <ul>
-        <li>Clear description of the problem</li>
-        <li>Evidence or documentation</li>
-        <li>What you're asking us to do</li>
+        <li>Descripción clara del problema</li>
+        <li>Evidencia o documentación</li>
+        <li>Qué nos pides que hagamos</li>
     </ul>
-    <p>We respond within 5 business days.</p>
+    <p>Respondemos en 5 días hábiles.</p>
 
-    <h3>Governing law:</h3>
-    <p><strong>These Terms are governed by the laws of Mexico.</strong> Any disputes will be resolved in the courts of Mexico.</p>
+    <h3>Ley aplicable:</h3>
+    <p><strong>Estos Términos se rigen por las leyes de México.</strong> Cualquier disputa se resolverá en los tribunales de México.</p>
 
-    <h2>12. Entire agreement</h2>
-    <p>These Terms constitute the entire agreement between you and El Antimetodo Soluciones regarding the use of our services.</p>
+    <h2>12. Acuerdo completo</h2>
+    <p>Estos Términos constituyen el acuerdo completo entre tú y El Antimetodo Soluciones respecto al uso de nuestros servicios.</p>
 
-    <h2>13. Contact</h2>
-    <p>For questions about these Terms, disputes, or legal matters:</p>
+    <h2>13. Contacto</h2>
+    <p>Para preguntas sobre estos Términos, disputas o asuntos legales:</p>
     <ul>
         <li>Email: <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a></li>
-        <li>Subject: "Legal - [Your Email]"</li>
+        <li>Asunto: "Legal - [Tu Email]"</li>
     </ul>
 </body>
 </html>

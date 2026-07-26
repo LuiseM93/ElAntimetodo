@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Política de Privacidad - El Antimetodo Soluciones</title>
+    <title>Política de Privacidad / Privacy Policy - El Antimetodo Soluciones</title>
     <style>
         body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 800px; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; }
         h1 { border-bottom: 2px solid #1a1a1a; padding-bottom: .5rem; }
@@ -11,9 +11,145 @@
         .platform { background: #f9f9f9; border: 1px solid #ddd; border-radius: 8px; padding: 1rem; margin: 1rem 0; }
         .note { background: #fff3cd; border: 1px solid #ffc107; padding: 1rem; border-radius: 4px; margin: 1rem 0; font-size: .95rem; }
         a { color: #0066cc; }
+        .lang-divider { border-top: 3px solid #1a1a1a; margin: 3rem 0; padding-top: 2rem; }
     </style>
 </head>
 <body>
+    <!-- ENGLISH VERSION (ProformaFlow - Global clients) -->
+    <h1>Privacy Policy</h1>
+    <p><strong>Responsible entity:</strong> El Antimetodo Soluciones</p>
+    <p><strong>Contact:</strong> <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a></p>
+    <p><strong>Last updated:</strong> January 2026</p>
+
+    <div class="note">
+        <strong>Scope:</strong> This policy covers four platforms operated by El Antimetodo Soluciones: <strong>TRAZZO RECIBO</strong> (trazzoapp.online), <strong>Citalist</strong> (citalist.com), <strong>El Antimetodo Tracker</strong> (elantimetodo.com), and <strong>ProformaFlow</strong> (proformaflow.app).
+    </div>
+
+    <h2>1. General principle</h2>
+    <p>Your data is yours. We do not sell, rent, or share your personal information with third parties for commercial purposes. We use only what's necessary for the tools to function.</p>
+
+    <h2>2. Data collection by platform</h2>
+
+    <div class="platform">
+        <h3>📄 TRAZZO RECIBO</h3>
+        <ul>
+            <li><strong>Receipts:</strong> Generated 100% in your browser (localStorage). We <strong>do not see or store</strong> any receipt data (clients, products, prices).</li>
+            <li><strong>Account:</strong> We store YOUR email, user ID, and plan status (Free/Pro) in Supabase ONLY for authentication.</li>
+            <li><strong>Nurture emails:</strong> If you check "Send me tips for billing better," we store YOUR email in Supabase to send you 7 educational emails (21 days). Each email has an unsubscribe button.</li>
+            <li><strong>Client email:</strong> ONLY used to send them the PDF. NOT stored, NOT marketed to.</li>
+            <li><strong>Payments:</strong> Stripe processes payments. We do not store card data.</li>
+            <li><strong>What we do NOT store:</strong> RFC, name, address, logo, company settings. All of this stays in your browser.</li>
+        </ul>
+    </div>
+
+    <div class="platform">
+        <h3>📅 Citalist</h3>
+        <ul>
+            <li><strong>Guest Version (Free):</strong> All your data (appointments, clients, templates) is stored 100% on your device (LocalStorage). We do not send anything to servers.</li>
+            <li><strong>Cloud Accounts:</strong> If you create a free or paid account, your appointments and clients sync and store in Supabase. We use Row Level Security so only you can access them.</li>
+            <li><strong>Data stored in cloud:</strong> Email (authentication), appointments, clients, templates, reminders.</li>
+            <li><strong>Data NOT stored in cloud:</strong> Password (hash), card data.</li>
+            <li><strong>WhatsApp:</strong> We only generate wa.me links. We do not access your WhatsApp chats or contacts.</li>
+            <li><strong>Payments:</strong> Stripe processes monthly subscriptions and lifetime. We do not store cards.</li>
+        </ul>
+    </div>
+
+    <div class="platform">
+        <h3>📊 El Antimetodo Tracker</h3>
+        <ul>
+            <li><strong>Habits:</strong> Progress, streaks, and notes stored in Supabase.</li>
+            <li><strong>Profile:</strong> Username, avatar, bio, and preferences.</li>
+            <li><strong>Community:</strong> Comments, likes, and challenge participation.</li>
+            <li><strong>Currently:</strong> Free service, no payments.</li>
+        </ul>
+    </div>
+
+    <div class="platform">
+        <h3>📦 ProformaFlow</h3>
+        <ul>
+            <li><strong>Documents:</strong> Real-time generation. We do NOT store PDFs on our servers. You must download and back them up.</li>
+            <li><strong>Shipping data:</strong> Shipper, consignee, products, Incoterms, HS codes, and carrier information in Supabase while your account is active.</li>
+            <li><strong>Account profile:</strong> Email (authentication), name, phone, notifications.</li>
+            <li><strong>Settings:</strong> Company name, address, tax ID, logo, default currency, default Incoterm.</li>
+            <li><strong>Payments:</strong> Stripe processes monthly subscriptions (Free/Pro/Business). We do not store cards.</li>
+            <li><strong>Email:</strong> Magic link for authentication, billing, and nurture emails (you can unsubscribe).</li>
+        </ul>
+    </div>
+
+    <h2>3. Third-party data processors</h2>
+    <ul>
+        <li><strong>Supabase:</strong> Database and authentication. Data in Ireland (EU). <a href="https://supabase.com/privacy">supabase.com/privacy</a></li>
+        <li><strong>Stripe:</strong> Payments and cards. Data in Ireland (EU). <a href="https://stripe.com/privacy">stripe.com/privacy</a></li>
+        <li><strong>Vercel:</strong> Website hosting. Temporary logs (90 days). <a href="https://vercel.com/legal/privacy-policy">vercel.com/legal/privacy-policy</a></li>
+        <li><strong>Resend:</strong> Email delivery (nurture, notifications). <a href="https://resend.com/privacy">resend.com/privacy</a></li>
+        <li><strong>Cloudflare:</strong> CDN and security (if applicable). <a href="https://www.cloudflare.com/privacypolicy">cloudflare.com/privacypolicy</a></li>
+    </ul>
+
+    <h2>4. Cookies and tracking</h2>
+    <p><strong>We do not use third-party cookies or analytics tracking.</strong></p>
+    <ul>
+        <li>We do not use Google Analytics or similar</li>
+        <li>We do not place advertising cookies</li>
+        <li>We do not track behavior across sites</li>
+    </ul>
+    <p>We use technically necessary cookies:</p>
+    <ul>
+        <li>Authentication sessions (Supabase)</li>
+        <li>User preferences stored in your browser</li>
+    </ul>
+
+    <h2>5. Your data rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+        <li><strong>Access:</strong> Request a copy of all your data</li>
+        <li><strong>Rectification:</strong> Correct incorrect data</li>
+        <li><strong>Cancellation:</strong> Delete your account and all your data</li>
+        <li><strong>Opposition:</strong> Opt out of email marketing (unsubscribe button)</li>
+    </ul>
+    <p><strong>To exercise these rights:</strong> Send email to <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a> with subject "Privacy - [Your Email]." We respond within 10 business days.</p>
+
+    <h2>6. How long we keep your data</h2>
+    <ul>
+        <li><strong>TRAZZO RECIBO:</strong> While your account exists + 30 days after deletion. Receipts = your browser (localStorage).</li>
+        <li><strong>Citalist:</strong> While your account exists + 30 days after deletion (Guest Version = your device).</li>
+        <li><strong>El Antimetodo Tracker:</strong> While your account exists + 30 days after deletion.</li>
+        <li><strong>ProformaFlow:</strong> While your account exists + 30 days after deletion (PDFs are NOT stored).</li>
+        <li><strong>Payment records (Stripe):</strong> 5 years (tax requirement).</li>
+        <li><strong>Server logs:</strong> Maximum 90 days.</li>
+    </ul>
+
+    <h2>7. Minors</h2>
+    <p>These services are not directed to users under 18. If we detect a minor user, we will close their account and delete their data.</p>
+
+    <h2>8. International data transfers</h2>
+    <p>All our providers (Supabase, Stripe, Vercel, Resend, Cloudflare) store data in the European Union, which has protection levels equivalent to Mexico. We do not transfer data to countries without adequate protection.</p>
+
+    <h2>9. Data security</h2>
+    <ul>
+        <li>HTTPS (TLS 1.2+) for all traffic</li>
+        <li>Database with Row Level Security (Supabase)</li>
+        <li>Cards processed directly by Stripe (never on our servers)</li>
+        <li>Passwordless authentication (magic link)</li>
+        <li>Automatic database backups</li>
+    </ul>
+
+    <h2>10. Changes to this policy</h2>
+    <p>We may update this policy periodically. Changes will be published on this page with an updated date. We will notify you by email for significant changes. Continued use of the services constitutes acceptance of the updated policy.</p>
+
+    <h2>11. Contact</h2>
+    <p>For privacy questions:</p>
+    <ul>
+        <li>Email: <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a></li>
+        <li>Subject: "Privacy - [Your Name/Email]"</li>
+    </ul>
+
+    <h2>12. Applicable law</h2>
+    <p>This policy is governed by the laws of Mexico. Any privacy disputes will be resolved in Mexican courts.</p>
+
+    <!-- LANGUAGE DIVIDER -->
+    <div class="lang-divider"></div>
+
+    <!-- SPANISH VERSION (Trazzo/Citalist - Spanish clients) -->
     <h1>Política de Privacidad</h1>
     <p><strong>Responsable:</strong> El Antimetodo Soluciones</p>
     <p><strong>Contacto:</strong> <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a></p>
@@ -33,7 +169,7 @@
         <ul>
             <li><strong>Recibos:</strong> Se generan 100% en tu navegador (localStorage). Nosotros <strong>no vemos ni guardamos</strong> ningún dato de recibos (clientes, productos, precios).</li>
             <li><strong>Cuenta:</strong> Guardamos TU email, ID de usuario y estado de plan (Free/Pro) en Supabase SOLO para autenticación.</li>
-            <li><strong>Nurture emails:</strong> Si marcas "Enviarme tips para cobrar mejor", guardamos TU email en Supabase para enviarte 7 emails educativos (21 días). Cada email tiene botón de cancelar suscripción.</li>
+            <li><strong>Emails de nurture:</strong> Si marcas "Enviarme tips para cobrar mejor", guardamos TU email en Supabase para enviarte 7 emails educativos (21 días). Cada email tiene botón de cancelar suscripción.</li>
             <li><strong>Email del cliente:</strong> SOLO se usa para enviarle el PDF. NO se guarda, NO recibe marketing.</li>
             <li><strong>Pagos:</strong> Stripe procesa pagos. No guardamos datos de tarjetas.</li>
             <li><strong>NO guardamos:</strong> RFC, nombre, dirección, logo, configuraciones de empresa. Todo eso se queda en tu navegador.</li>
@@ -55,7 +191,7 @@
     <div class="platform">
         <h3>📊 El Antimetodo Tracker</h3>
         <ul>
-            <li><strong>Hábitos:</strong> Progreso, streaks y notas de hábitos en Supabase.</li>
+            <li><strong>Hábitos:</strong> Progreso, streaks y notas en Supabase.</li>
             <li><strong>Perfil:</strong> Username, avatar, bio y preferencias.</li>
             <li><strong>Comunidad:</strong> Comentarios, likes y participación en retos.</li>
             <li><strong>Actualmente:</strong> Servicio gratuito, sin pagos.</li>
@@ -96,7 +232,7 @@
         <li>Preferencias de usuario guardadas en tu navegador</li>
     </ul>
 
-    <h2>5. Tus derechos ARCO (LFPDPPP México)</h2>
+    <h2>5. Tus derechos ARCO</h2>
     <p>Tienes derecho a:</p>
     <ul>
         <li><strong>Acceso:</strong> Solicitar una copia de todos tus datos</li>
