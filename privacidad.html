@@ -15,14 +15,14 @@
     </style>
 </head>
 <body>
-    <!-- ENGLISH VERSION (ProformaFlow - Global clients) -->
+    <!-- ENGLISH VERSION (ProformaFlow / RankForge - Global clients) -->
     <h1>Privacy Policy</h1>
     <p><strong>Responsible entity:</strong> El Antimetodo Soluciones</p>
     <p><strong>Contact:</strong> <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a></p>
-    <p><strong>Last updated:</strong> January 2026</p>
+    <p><strong>Last updated:</strong> July 2026</p>
 
     <div class="note">
-        <strong>Scope:</strong> This policy covers four platforms operated by El Antimetodo Soluciones: <strong>TRAZZO RECIBO</strong> (trazzoapp.online), <strong>Citalist</strong> (citalist.com), <strong>El Antimetodo Tracker</strong> (elantimetodo.com), and <strong>ProformaFlow</strong> (proformaflow.app).
+        <strong>Scope:</strong> This policy covers five platforms operated by El Antimetodo Soluciones: <strong>TRAZZO RECIBO</strong> (trazzoapp.online), <strong>Citalist</strong> (citalist.com), <strong>El Antimetodo Tracker</strong> (elantimetodo.com), <strong>ProformaFlow</strong> (proformaflow.app), and <strong>RankForge</strong> (getrankforge.com).
     </div>
 
     <h2>1. General principle</h2>
@@ -76,13 +76,29 @@
         </ul>
     </div>
 
+    <div class="platform">
+        <h3>🚀 RankForge</h3>
+        <ul>
+            <li><strong>What we collect:</strong> Email (authentication, account registration, lead capture), plan selection (Growth/Scale/Agency), keywords for content generation.</li>
+            <li><strong>Marketing preference:</strong> We store your opt-in/out choice for nurture emails and tips. You can update this anytime.</li>
+            <li><strong>Payments:</strong> Stripe processes monthly subscriptions (Growth $1,250/m, Scale $2,500/m, Agency $5,000/m). We do not store card data.</li>
+            <li><strong>Google Sheets/Drive:</strong> Client queue, generated articles, and performance logs stored in Google Workspace (connected via service account). Only we have access.</li>
+            <li><strong>Email:</strong> Resend for nurture sequence (educational emails, you can unsubscribe) and notifications.</li>
+            <li><strong>Vercel:</strong> Hosting — temporary server logs (90 days).</li>
+            <li><strong>What we do NOT collect:</strong> End-customer data of your clients, website visitor tracking, location data, browsing history.</li>
+        </ul>
+    </div>
+
     <h2>3. Third-party data processors</h2>
     <ul>
-        <li><strong>Supabase:</strong> Database and authentication. Data in Ireland (EU). <a href="https://supabase.com/privacy">supabase.com/privacy</a></li>
-        <li><strong>Stripe:</strong> Payments and cards. Data in Ireland (EU). <a href="https://stripe.com/privacy">stripe.com/privacy</a></li>
+        <li><strong>Supabase:</strong> Database and authentication (Trazzo, Citalist, Tracker, ProformaFlow). Data in Ireland (EU). <a href="https://supabase.com/privacy">supabase.com/privacy</a></li>
+        <li><strong>Stripe:</strong> Payments and cards for all platforms. Data in Ireland (EU). <a href="https://stripe.com/privacy">stripe.com/privacy</a></li>
         <li><strong>Vercel:</strong> Website hosting. Temporary logs (90 days). <a href="https://vercel.com/legal/privacy-policy">vercel.com/legal/privacy-policy</a></li>
         <li><strong>Resend:</strong> Email delivery (nurture, notifications). <a href="https://resend.com/privacy">resend.com/privacy</a></li>
         <li><strong>Cloudflare:</strong> CDN and security (if applicable). <a href="https://www.cloudflare.com/privacypolicy">cloudflare.com/privacypolicy</a></li>
+        <li><strong>Google Workspace (Sheets/Drive):</strong> Content pipeline queue, article storage, logs (RankForge only). <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+        <li><strong>OpenRouter:</strong> AI model API for article generation (RankForge pipeline). We send keywords, not personal data. <a href="https://openrouter.ai/privacy">openrouter.ai/privacy</a></li>
+        <li><strong>Firecrawl:</strong> SERP research API (RankForge pipeline). We send keywords, not personal data. <a href="https://www.firecrawl.dev/privacy">firecrawl.dev/privacy</a></li>
     </ul>
 
     <h2>4. Cookies and tracking</h2>
@@ -114,6 +130,7 @@
         <li><strong>Citalist:</strong> While your account exists + 30 days after deletion (Guest Version = your device).</li>
         <li><strong>El Antimetodo Tracker:</strong> While your account exists + 30 days after deletion.</li>
         <li><strong>ProformaFlow:</strong> While your account exists + 30 days after deletion (PDFs are NOT stored).</li>
+        <li><strong>RankForge:</strong> While your account exists + 30 days after deletion. Google Drive articles: your responsibility to back up.</li>
         <li><strong>Payment records (Stripe):</strong> 5 years (tax requirement).</li>
         <li><strong>Server logs:</strong> Maximum 90 days.</li>
     </ul>
@@ -122,7 +139,7 @@
     <p>These services are not directed to users under 18. If we detect a minor user, we will close their account and delete their data.</p>
 
     <h2>8. International data transfers</h2>
-    <p>All our providers (Supabase, Stripe, Vercel, Resend, Cloudflare) store data in the European Union, which has protection levels equivalent to Mexico. We do not transfer data to countries without adequate protection.</p>
+    <p>All our providers store data in jurisdictions with adequate protection levels (EU for Supabase, Stripe, Resend, Cloudflare; US for Google Workspace, Vercel, OpenRouter, Firecrawl with standard contractual clauses). We do not transfer data to countries without adequate protection.</p>
 
     <h2>9. Data security</h2>
     <ul>
@@ -131,6 +148,7 @@
         <li>Cards processed directly by Stripe (never on our servers)</li>
         <li>Passwordless authentication (magic link)</li>
         <li>Automatic database backups</li>
+        <li>Service-account scoped access for Google Workspace (limited to specific Sheets/Drive)</li>
     </ul>
 
     <h2>10. Changes to this policy</h2>
@@ -153,10 +171,10 @@
     <h1>Política de Privacidad</h1>
     <p><strong>Responsable:</strong> El Antimetodo Soluciones</p>
     <p><strong>Contacto:</strong> <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a></p>
-    <p><strong>Última actualización:</strong> Enero 2026</p>
+    <p><strong>Última actualización:</strong> Julio 2026</p>
 
     <div class="note">
-        <strong>Alcance:</strong> Esta política cubre cuatro plataformas operadas por El Antimetodo Soluciones: <strong>TRAZZO RECIBO</strong> (trazzoapp.online), <strong>Citalist</strong> (citalist.com), <strong>El Antimetodo Tracker</strong> (elantimetodo.com) y <strong>ProformaFlow</strong> (proformaflow.app).
+        <strong>Alcance:</strong> Esta política cubre cinco plataformas operadas por El Antimetodo Soluciones: <strong>TRAZZO RECIBO</strong> (trazzoapp.online), <strong>Citalist</strong> (citalist.com), <strong>El Antimetodo Tracker</strong> (elantimetodo.com), <strong>ProformaFlow</strong> (proformaflow.app) y <strong>RankForge</strong> (getrankforge.com).
     </div>
 
     <h2>1. Principio general</h2>
@@ -210,13 +228,29 @@
         </ul>
     </div>
 
+    <div class="platform">
+        <h3>🚀 RankForge</h3>
+        <ul>
+            <li><strong>Qué recopilamos:</strong> Email (autenticación, registro, captura leads), plan seleccionado (Growth/Scale/Agency), keywords para generación de contenido.</li>
+            <li><strong>Preferencia marketing:</strong> Guardamos tu aceptación/rechazo para emails de nurture y tips. Puedes actualizarla en cualquier momento.</li>
+            <li><strong>Pagos:</strong> Stripe procesa suscripciones mensuales (Growth $1,250/m, Scale $2,500/m, Agency $5,000/m). No guardamos datos de tarjetas.</li>
+            <li><strong>Google Sheets/Drive:</strong> Cola de clientes, artículos generados y logs de rendimiento almacenados en Google Workspace (conectado vía service account). Solo nosotros tenemos acceso.</li>
+            <li><strong>Email:</strong> Resend para secuencia nurture (emails educativos, puedes cancelar suscripción) y notificaciones.</li>
+            <li><strong>Vercel:</strong> Hosting — logs temporales del servidor (90 días).</li>
+            <li><strong>NO recopilamos:</strong> Datos de clientes finales de tus agencias, tracking de visitantes, ubicación, historial de navegación.</li>
+        </ul>
+    </div>
+
     <h2>3. Proveedores que procesan tus datos</h2>
     <ul>
-        <li><strong>Supabase:</strong> Base de datos y autenticación. Datos en Irlanda (UE). <a href="https://supabase.com/privacy">supabase.com/privacy</a></li>
+        <li><strong>Supabase:</strong> Base de datos y autenticación (Trazzo, Citalist, Tracker, ProformaFlow). Datos en Irlanda (UE). <a href="https://supabase.com/privacy">supabase.com/privacy</a></li>
         <li><strong>Stripe:</strong> Pagos y tarjetas. Datos en Irlanda (UE). <a href="https://stripe.com/privacy">stripe.com/privacy</a></li>
         <li><strong>Vercel:</strong> Hosting de sitios web. Logs temporales (90 días). <a href="https://vercel.com/legal/privacy-policy">vercel.com/legal/privacy-policy</a></li>
         <li><strong>Resend:</strong> Envío de emails (nurture, notificaciones). <a href="https://resend.com/privacy">resend.com/privacy</a></li>
         <li><strong>Cloudflare:</strong> CDN y seguridad (si aplica). <a href="https://www.cloudflare.com/privacypolicy">cloudflare.com/privacypolicy</a></li>
+        <li><strong>Google Workspace (Sheets/Drive):</strong> Pipeline de contenido, almacenamiento de artículos, logs (solo RankForge). <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+        <li><strong>OpenRouter:</strong> API de modelo IA para generación de artículos (pipeline RankForge). Enviamos keywords, no datos personales. <a href="https://openrouter.ai/privacy">openrouter.ai/privacy</a></li>
+        <li><strong>Firecrawl:</strong> API de investigación SERP (pipeline RankForge). Enviamos keywords, no datos personales. <a href="https://www.firecrawl.dev/privacy">firecrawl.dev/privacy</a></li>
     </ul>
 
     <h2>4. Cookies y tracking</h2>
@@ -248,6 +282,7 @@
         <li><strong>Citalist:</strong> Mientras tu cuenta existe + 30 días post-borrado (Versión Invitada = tu dispositivo).</li>
         <li><strong>El Antimetodo Tracker:</strong> Mientras tu cuenta existe + 30 días post-borrado.</li>
         <li><strong>ProformaFlow:</strong> Mientras tu cuenta existe + 30 días post-borrado (PDFs NO se guardan).</li>
+        <li><strong>RankForge:</strong> Mientras tu cuenta existe + 30 días post-borrado. Artículos en Google Drive: responsabilidad tuya respaldarlos.</li>
         <li><strong>Registros de pago (Stripe):</strong> 5 años (obligación fiscal).</li>
         <li><strong>Logs de servidor:</strong> 90 días máximo.</li>
     </ul>
@@ -256,7 +291,7 @@
     <p>Estos servicios no están dirigidos a menores de 18 años. Si detectamos un usuario menor, cerraremos su cuenta y borraremos sus datos.</p>
 
     <h2>8. Transferencias internacionales</h2>
-    <p>Todos nuestros proveedores (Supabase, Stripe, Vercel, Resend, Cloudflare) almacenan datos en la Unión Europea, que tiene niveles de protección equivalentes a México. No transferimos datos a países sin protección adecuada.</p>
+    <p>Todos nuestros proveedores almacenan datos en jurisdicciones con niveles de protección adecuados (UE para Supabase, Stripe, Resend, Cloudflare; EE.UU. para Google Workspace, Vercel, OpenRouter, Firecrawl con cláusulas contractuales estándar). No transferimos datos a países sin protección adecuada.</p>
 
     <h2>9. Seguridad de tus datos</h2>
     <ul>
@@ -265,6 +300,7 @@
         <li>Tarjetas procesadas directamente por Stripe (nunca en nuestros servidores)</li>
         <li>Autenticación sin passwords (magic link)</li>
         <li>Backups automáticos de base de datos</li>
+        <li>Acceso limitado a service account de Google Workspace (solo Sheets/Drive específicos)</li>
     </ul>
 
     <h2>10. Cambios a esta política</h2>

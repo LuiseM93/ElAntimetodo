@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "El Antimetodo — Ecosistema de autonomía"
-description: "Cuatro herramientas, un mismo principio: tu control, tu ritmo, tu libertad. TRAZZO RECIBO, Citalist, El Antimetodo Tracker y ProformaFlow."
+description: "Cinco herramientas, un mismo principio: tu control, tu ritmo, tu libertad. TRAZZO RECIBO, Citalist, El Antimetodo Tracker, ProformaFlow y RankForge."
 permalink: /landing/
 ---
 
@@ -11,13 +11,13 @@ permalink: /landing/
     <div class="landing-brand">
       <img src="{{ '/assets/logo.png' | relative_url }}" alt="El Antimetodo" class="landing-logo">
       <h1 class="landing-title">Ecosistema de autonomía</h1>
-      <p class="landing-subtitle">Cuatro herramientas independientes. Un mismo principio: <strong>tus datos, tu control, tu ritmo.</strong></p>
+      <p class="landing-subtitle">Cinco herramientas independientes. Un mismo principio: <strong>tus datos, tu control, tu ritmo.</strong></p>
     </div>
   </section>
 
-  <!-- Three Platforms Grid -->
+  <!-- Five Platforms Grid -->
   <section class="landing-grid">
-    
+
     <!-- TRAZZO RECIBO -->
     <article class="landing-card" data-platform="trazzo">
       <div class="card-logo">
@@ -124,6 +124,33 @@ permalink: /landing/
       </div>
     </article>
 
+    <!-- RANKFORGE -->
+    <article class="landing-card" data-platform="rankforge">
+      <div class="card-logo">
+        <img src="{{ '/assets/logo.png' | relative_url }}" alt="RankForge" loading="lazy">
+      </div>
+      <div class="card-content">
+        <h2 class="card-name">RANKFORGE</h2>
+        <p class="card-tagline">White-label SEO content pipeline for agencies</p>
+        <ul class="card-features">
+          <li>✅ 20–100 SEO articles/month — delivered to Google Docs</li>
+          <li>✅ AI-powered SERP → Outline → Draft → QA → Delivery</li>
+          <li>✅ Fully white-label (your client sees your brand, not ours)</li>
+          <li>✅ Stripe billing (Growth $1,250/m · Scale $2,500/m · Agency $5,000/m)</li>
+          <li>✅ 48-hour turnaround on content</li>
+          <li>✅ Token-based client portal for keyword submission</li>
+        </ul>
+        <div class="card-pricing">
+          <span class="price">From $1,250 USD/mo</span>
+          <span class="period">20–100 articles/month · cancel anytime</span>
+        </div>
+        <a href="https://getrankforge.com" target="_blank" rel="noopener" class="card-cta">
+          <span>Ir a RankForge</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+        </a>
+      </div>
+    </article>
+
   </section>
 
   <!-- Footer / Contact -->
@@ -132,9 +159,9 @@ permalink: /landing/
       ¿Dudas? <a href="mailto:soporte@elantimetodo.com">soporte@elantimetodo.com</a>
     </p>
     <nav class="footer-legal">
-      <a href="{{ '/privacidad' | relative_url }}">Privacidad</a>
+      <a href="https://elantimetodo.com/privacidad">Privacidad</a>
       <span class="divider">·</span>
-      <a href="{{ '/terminos' | relative_url }}">Términos</a>
+      <a href="https://elantimetodo.com/terminos">Términos</a>
     </nav>
     <p class="footer-copyright">© 2026 El Antimetodo Soluciones · México</p>
   </section>
@@ -198,7 +225,7 @@ permalink: /landing/
 /* Grid */
 .landing-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 1.5rem;
   margin-bottom: 3rem;
 }
