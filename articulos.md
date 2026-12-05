@@ -95,19 +95,6 @@ description: Artículos que desafían lo que creías saber sobre aprender idioma
     <h3 style="margin-top: 3rem; text-align: center; color: var(--secondary-color);">Artículos Recientes:</h3>
     <div class="article-card-list">
 
-      <!-- Artículo: Aprendiendo coreano en 180 días -->
-      <a href="{{ '/experimento-coreano' | relative_url }}" class="article-card">
-        <div class="article-card-content">
-          <div class="article-tags">
-            <span class="tag tag-antimetodo">ANTIMÉTODO</span>
-          </div>
-          <h3>Aprendiendo coreano en 180 días</h3>
-          <p class="excerpt">Próximamente.</p>
-          <span class="read-more">Ver desarrollo →</span>
-          <p class="article-meta">Publicado: Próximamente</p>
-        </div>
-      </a>
-
       <!-- Artículo: RETO Aprendiendo CHINO con El Antimétodo -->
       <a href="{{ '/reto-aprendiendo-chino' | relative_url }}" class="article-card">
         <img src="{{ '/assets/chino-reto.png' | relative_url }}" alt="RETO Aprendiendo CHINO" class="featured-image">
@@ -119,6 +106,19 @@ description: Artículos que desafían lo que creías saber sobre aprender idioma
           <p class="excerpt">Explico cómo aprender chino con el Antimétodo</p>
           <span class="read-more">Leer más →</span>
           <p class="article-meta">Publicado: 4 de diciembre de 2026</p>
+        </div>
+      </a>
+
+      <!-- Artículo: Aprendiendo coreano en 180 días -->
+      <a href="{{ '/experimento-coreano' | relative_url }}" class="article-card">
+        <div class="article-card-content">
+          <div class="article-tags">
+            <span class="tag tag-antimetodo">ANTIMÉTODO</span>
+          </div>
+          <h3>Aprendiendo coreano en 180 días</h3>
+          <p class="excerpt">Próximamente.</p>
+          <span class="read-more">Ver desarrollo →</span>
+          <p class="article-meta">Publicado: Próximamente</p>
         </div>
       </a>
 
