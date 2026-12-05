@@ -143,6 +143,9 @@ description: Conoce a José Luis Hernández, el creador de El Antimétodo. Descu
         <ul style="padding-left: 1.2rem;">
           <li>Metro Exodus</li>
           <li>Final Fantasy VII Rebirth</li>
+          <li>Final Fantasy XIII</li>
+          <li>Final Fantasy XIII-2</li>
+          <li>Outlast 2</li>
           <li><strong>TODA</strong> la saga de Resident Evil (0, 1, 2, 3, 4, 5, 6, 7, Umbrella Chronicles, Dark Chronicles, Code Veronica)</li>
         </ul>
       </div>
@@ -150,11 +153,12 @@ description: Conoce a José Luis Hernández, el creador de El Antimétodo. Descu
       <div style="background: white; padding: 1.5rem; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border-top: 4px solid #28a745;">
         <h3 style="margin-top: 0; color: #28a745;">🇫🇷 Francés</h3>
         <ul style="padding-left: 1.2rem;">
-          <li>Hogwarts Legacy (Estaba estudiando inglés, pero como no me gusta el acento británico lo jugué en francés JAJAJ)</li>
+          <li>Hogwarts Legacy</li>
+          <li>Ocarina of Time Remake</li>
           <li>Cyberpunk 2077</li>
           <li>Trilogía Mass Effect (1, 2, 3)</li>
           <li>Star Wars Survivor</li>
-          <li>Assassin's Creed Unity (si, el de parís jajajaj)</li>
+          <li>Assassin's Creed Unity</li>
           <li>Saga A Plague Tale (Innocence y Requiem)</li>
           <li>Marvel's Spider-Man (Miles Morales y 2)</li>
           <li>The Last of Us Part II</li>
