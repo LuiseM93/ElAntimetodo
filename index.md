@@ -1,21 +1,18 @@
 ---
 layout: default
-title: Olvida la Gramática y Habla con Fluidez | El Antimétodo
-description: Aprende idiomas divirtiéndote: el método basado en input comprensible para hablar con fluidez natural viendo series y jugando. ¡Empieza gratis en 2 min!
+title: El Antimétodo | Aprende idiomas sin gramática
+description: Aprende idiomas sin gramática de forma natural, divertida y eficiente con videojuegos, series y películas hasta hablar con fluidez.
 ---
 
 <div class="hero-section">
   <div class="hero-container">
     <div class="hero-text">
-      <h1>Olvida la gramática: Habla cualquier idioma con fluidez natural divirtiéndote</h1>
-      <p class="subtitle">El método que usé para entender <strong>francés sin subtítulos en solo 7 meses</strong> — sin clases, sin libros, solo con contenido que disfrutas.</p>
+      <h1>El Antimétodo</h1>
+      <p class="subtitle">Aprende idiomas <strong>sin gramática</strong>, de forma <strong>natural, divertida y eficiente</strong>, con videojuegos, series y películas hasta alcanzar la fluidez.</p>
       <div class="hero-buttons">
-        <a href="#registro-guia" class="btn btn-primary">Descargar mi Guía Gratuita →</a>
+        <a href="{{ '/fundamentos' | relative_url }}" class="btn btn-primary">Ir a Fundamentos</a>
         <a href="{{ '/test-ubicacion' | relative_url }}" class="btn btn-outline">Descubre tu etapa</a>
       </div>
-      <p class="hero-microcopy">
-        ✓ Toma menos de 2 minutos • ✓ Completamente Gratis
-      </p>
     </div>
     <div class="hero-image">
       <img src="{{ '/assets/supremacy.jpg' | relative_url }}" alt="Gráfico sobre la supremacía de El Antimétodo">
@@ -45,22 +42,6 @@ description: Aprende idiomas divirtiéndote: el método basado en input comprens
       <p>Usa tu tiempo libre: series, peliculas, videojuegos, ¡lo que te guste!</p>
     </div>
   </div>
-</section>
-
-<!-- SECCIÓN DE CAPTURA DE LEADS (LEAD MAGNET) - POSICIÓN DE ALTO IMPACTO -->
-<section id="registro-guia" class="content-section" style="background: linear-gradient(135deg, #f0e6f6 0%, #ffffff 100%); border: 2px solid var(--light-purple-color); text-align: center; padding: 3rem 1.5rem; scroll-margin-top: 2rem; margin-top: 0;">
-  <h2 style="margin-top: 0; color: var(--primary-color);">¿Quieres mi Guía de inicio + Mi rutina de idiomas?</h2>
-  <p style="font-size: 1.1em; color: var(--text-light-color); margin-bottom: 2rem; max-width: 700px; margin-left: auto; margin-right: auto; line-height: 1.6;">
-    ⚡ <strong>¿Es realmente gratis?</strong> → Sí, 100%. Cero letras chiquitas.<br>
-    ⚡ <strong>¿Funciona si estoy en cero?</strong> → Sí, la guía te da el paso a paso.<br>
-    ⚡ <strong>¿Qué necesito para empezar?</strong> → Una serie que te guste, internet y ganas de soltar los libros.
-  </p>
-  <div style="max-width: 500px; margin: 0 auto;">
-    <div class="ml-embedded" data-form="RksRhl"></div>
-  </div>
-  <p style="font-size: 0.85em; color: var(--text-light-color); margin-top: 1.5rem;">
-    ✓ TOTALMENTE GRATIS • ✓ Sin Spam • ✓ Cancela cuando quieras
-  </p>
 </section>
 
 <style>
@@ -276,11 +257,11 @@ description: Aprende idiomas divirtiéndote: el método basado en input comprens
 
     <div class="step-card-new">
       <div class="step-icon">🗺️</div>
-      <h3>2. Obtén tu Guía Rápida</h3>
-      <p>Baja la <strong>Guía de Inicio PDF</strong> y lee los <strong>Fundamentos</strong>. Entender por qué el input funciona es lo que te dará la ventaja real.</p>
+      <h3>2. Leer la teoría</h3>
+      <p>Lee los <strong>Fundamentos</strong> para entender por qué el input comprensible te ayuda a adquirir idiomas de forma natural.</p>
       <div class="step-buttons-container">
-        <a href="#registro-guia" onclick="gtag('event', 'click_guia_pdf', {'event_category': 'leads'});" class="btn btn-primary" style="width: 100%; font-size: 0.9em;">Quiero la Guía →</a>
-        <a href="{{ '/fundamentos' | relative_url }}" onclick="gtag('event', 'click_fundamentos', {'event_category': 'info'});" class="btn btn-outline" style="width: 100%; font-size: 0.9em;">Leer Fundamentos →</a>
+        <a href="{{ '/fundamentos' | relative_url }}" onclick="gtag('event', 'click_fundamentos', {'event_category': 'info'});" class="btn btn-primary" style="width: 100%; font-size: 0.9em;">Ir a Fundamentos</a>
+        <a href="https://elantimetodo.com/assets/guia-inicio.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="width: 100%; font-size: 0.9em;">Abrir guía rápida PDF</a>
       </div>
     </div>
 
