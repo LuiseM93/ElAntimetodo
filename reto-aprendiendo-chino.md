@@ -27,6 +27,36 @@ description: "Explico cómo aprender chino con el Antimétodo"
   margin-top: 2rem;
   margin-bottom: 1rem;
 }
+.stage-marker {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 2.4rem 0 1.1rem;
+  color: var(--primary-color);
+  font-family: var(--font-primary);
+  font-size: 1.2em;
+  font-weight: 700;
+}
+.stage-marker::before,
+.stage-marker::after {
+  content: "";
+  flex: 1;
+  border-top: 1px dashed var(--light-purple-color);
+}
+.stage-marker span {
+  padding: 0.35rem 0.8rem;
+  border-radius: 5px;
+  background: #f1eaf7;
+}
+.key-phrase {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+.key-emphasis {
+  color: var(--secondary-color);
+  font-style: italic;
+  font-weight: 600;
+}
 .article-list {
   list-style: none;
   padding-left: 0;
@@ -171,20 +201,7 @@ description: "Explico cómo aprender chino con el Antimétodo"
         </tbody>
       </table>
     </div>
-    <p class="study-note">Muestra de cuatro semestres: 68 evaluaciones orales y 64 auditivas. ACTFL</p>
-
-    <p>Que proviene de Proviene de un informe técnico oficial de ACTFL (American Council on the Teaching of Foreign Languages), publicado el 2 de mayo de 2023.</p>
-    <p><strong>Referencia exacta:</strong></p>
-    <p>Erwin Tschirner (2023). <em>Assessing Evidence of Validity and Reliability of the ACTFL Listening Proficiency Test (LPT)</em>. Technical Report 2023/2-PUB-2.</p>
-    <p>Fuente original</p>
-    <p><a href="https://www.actfl.org/uploads/files/general/Documents/assessments/acereports/LPT_Report_ACE_2023.pdf" target="_blank" rel="noopener noreferrer">Descargar informe PDF de ACTFL</a></p>
-    <p><strong>Dónde encontrarlo:</strong> página impresa 51, <strong>Table 27: Mean Listening Proficiency Levels of Chinese, German, and Spanish Students at U.S. Colleges and Universities.</strong></p>
-
-    <h3 class="article-section-title">Definiciones rápidas:</h3>
-    <ul class="article-list">
-      <li><strong>Adquisición:</strong> proceso inconsciente de aprendizaje del idioma, que resulta en una capacidad natural, instintiva, y espontánea del idioma.</li>
-      <li><strong>Aprendizaje:</strong> Proceso consciente de aprendizaje de idioma, que toma en cuenta la metodología del aprendizaje para conocimiento y habilidades comunes.</li>
-    </ul>
+    <p class="study-note">Muestra de cuatro semestres: 68 evaluaciones orales y 64 auditivas.</p>
 
     <p>Los estudiantes luego de incluso después de 4 años seguían en NIVELES BÁSICOS EN ENTENDIMIENTO, SIGUE SONANDO ALIENÍGENA PARA ELLOS LUEGO DE 4 AÑOS, es el resultado de una metodología y desfasada en mi opinión</p>
 
@@ -193,31 +210,41 @@ description: "Explico cómo aprender chino con el Antimétodo"
       <cite>El Creador de El Antimétodo</cite>
     </blockquote>
 
-    <p>El Antimétodo original parte de 4 etapas, para aprender chino mandarín durante la primera etapa, es decir máximo los primeros mes a dos meses, para esto utilizaré (como es común) un mazo de Anki de 1000 palabras más frecuentes de REFOLD, de chino simplificado, esto permitirá más adelante con las palabras en la memoria con la inmersión y repetición adquirir inconscientemente aquellas palabras, formando una bola de nieve de palabras que cada vez crecerá más, esto solamente será un puente a la inmersión.</p>
+    <h3 class="article-section-title">Definiciones rápidas:</h3>
+    <ul class="article-list">
+      <li><strong>Adquisición:</strong> proceso inconsciente de aprendizaje del idioma, que resulta en una capacidad natural, instintiva, y espontánea del idioma.</li>
+      <li><strong>Aprendizaje:</strong> Proceso consciente de aprendizaje de idioma, que toma en cuenta la metodología del aprendizaje para conocimiento y habilidades comunes.</li>
+    </ul>
+
+    <h3 class="stage-marker"><span>Etapa 1</span></h3>
+    <p>El Antimétodo original parte de 4 etapas, para aprender chino mandarín durante la <strong class="key-phrase">primera etapa</strong>, es decir máximo los primeros mes a dos meses, para esto utilizaré (como es común) un mazo de Anki de 1000 palabras más frecuentes de REFOLD, de chino simplificado, esto permitirá más adelante con las palabras en la memoria con la inmersión y repetición adquirir inconscientemente aquellas palabras, formando una bola de nieve de palabras que cada vez crecerá más, esto solamente será <em class="key-emphasis">un puente a la inmersión</em>.</p>
 
     <p>Así también durante mi experiencia me he percatado que existen posiblemente cosas que sean difíciles de adquirir mediante pura inmersión, podría ser debido a que teniendo un idioma nativo existan vicios o categorías fonéticas ya establecidas. Para un hispanohablante en un comienzo puede ser casi imposible distinguir tsu y su en japonés con solamente oírlos, y probablemente después de muchísimas horas lo siga siendo, deduzco que sea posible que los vicios de la lengua materna crean fuertes categorías fonéticas, por lo consecuente creo así que la mejor manera de evitar esto sea aprendiendo levemente a diferenciar los nuevos sonidos fonéticos, así como aprender a reproducirlos.</p>
 
-    <h3 class="article-section-title">En fin, utilizaré para la etapa 1:</h3>
+    <h4 class="article-section-title">En fin, utilizaré para la etapa 1:</h4>
     <ul class="resource-list">
       <li><span>1-. </span><a class="btn" href="https://refold.la/decks/buy/fundamental-vocabulary-to-learn-mandarin" target="_blank" rel="noopener noreferrer">Mazo 1000 palabras comunes Refold Chino tradicional</a></li>
       <li><span>2-. </span><a class="btn" href="https://prod.refold.la/decks/buy/mandarin-minimal-pairs-trainer" target="_blank" rel="noopener noreferrer">Entrenamiento tonos</a></li>
     </ul>
     <p>Durante alrededor de un mes, mes y medio.</p>
 
-    <p>Luego para etapa 2 adquirir el idioma comenzaré a consumir contenido inmersión con subtítulos en chino simplificado:</p>
-    <p>Algunos recursos</p>
+    <h3 class="stage-marker"><span>Etapa 2</span></h3>
+    <p>Luego para etapa 2 adquirir el idioma comenzaré a consumir <strong class="key-phrase">contenido inmersión con subtítulos en chino simplificado</strong>:</p>
+    <p><em class="key-emphasis">Algunos recursos</em></p>
     <ul class="article-list">
       <li>Contenido inmersión principiante: <a href="https://zenith-raincoat-5cf.notion.site/Beginner-Immersion-Content-fb77202d5abc4409988ac42069bdad8f" target="_blank" rel="noopener noreferrer">https://zenith-raincoat-5cf.notion.site/Beginner-Immersion-Content-fb77202d5abc4409988ac42069bdad8f</a></li>
       <li>Recursos mandarín en general: <a href="https://zenith-raincoat-5cf.notion.site/Refold-Mandarin-Resources-d54bfade358b4d0a88b5600acb99582b" target="_blank" rel="noopener noreferrer">https://zenith-raincoat-5cf.notion.site/Refold-Mandarin-Resources-d54bfade358b4d0a88b5600acb99582b</a></li>
     </ul>
 
-    <p>Cabe recalcar que va a tomar tiempo, y como es común incluso en idiomas más fáciles al comienzo será muy difícil incluso entender contenido sencillo, pero con el tiempo simplemente hará click y se sentirá el progreso repentino, por la constancia.</p>
+    <p>Cabe recalcar que va a tomar tiempo, y como es común incluso en idiomas más fáciles al comienzo será muy difícil incluso entender contenido sencillo, pero con el tiempo simplemente <em class="key-emphasis">hará click</em> y se sentirá el progreso repentino, por la <strong class="key-phrase">constancia</strong>.</p>
 
+    <h3 class="stage-marker"><span>Etapa 3</span></h3>
     <div class="article-link-button">
       <a class="btn btn-primary" href="{{ '/etapas' | relative_url }}">Para la tercera etapa simplemente removeré subtítulos</a>
     </div>
 
-    <p>Para la última etapa o entre medios utilizaré HelloTalk o tándem para hablar con personas.</p>
+    <h3 class="stage-marker"><span>Etapa 4</span></h3>
+    <p>Para la <strong class="key-phrase">última etapa</strong> o entre medios utilizaré HelloTalk o tándem para <em class="key-emphasis">hablar con personas</em>.</p>
 
     <h3 class="article-section-title">EXTRAS.</h3>
     <p>Videos sobre los TONOS</p>
@@ -226,5 +253,12 @@ description: "Explico cómo aprender chino con el Antimétodo"
       <li><a href="https://www.youtube.com/watch?v=3wV8B4bx1lM&amp;t=236s" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=3wV8B4bx1lM&amp;t=236s</a></li>
       <li><a href="https://www.youtube.com/watch?v=WFcNEyC98nw" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=WFcNEyC98nw</a></li>
     </ul>
+
+    <p>Que proviene de Proviene de un informe técnico oficial de ACTFL (American Council on the Teaching of Foreign Languages), publicado el 2 de mayo de 2023.</p>
+    <p><strong>Referencia exacta:</strong></p>
+    <p>Erwin Tschirner (2023). <em>Assessing Evidence of Validity and Reliability of the ACTFL Listening Proficiency Test (LPT)</em>. Technical Report 2023/2-PUB-2.</p>
+    <p>Fuente original</p>
+    <p><a href="https://www.actfl.org/uploads/files/general/Documents/assessments/acereports/LPT_Report_ACE_2023.pdf" target="_blank" rel="noopener noreferrer">Descargar informe PDF de ACTFL</a></p>
+    <p><strong>Dónde encontrarlo:</strong> página impresa 51, <strong>Table 27: Mean Listening Proficiency Levels of Chinese, German, and Spanish Students at U.S. Colleges and Universities.</strong></p>
   </section>
 </main>
