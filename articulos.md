@@ -108,6 +108,20 @@ description: Artículos que desafían lo que creías saber sobre aprender idioma
         </div>
       </a>
 
+      <!-- Artículo: RETO Aprendiendo CHINO con El Antimétodo -->
+      <a href="{{ '/reto-aprendiendo-chino' | relative_url }}" class="article-card">
+        <img src="{{ '/assets/chino-reto.png' | relative_url }}" alt="RETO Aprendiendo CHINO" class="featured-image">
+        <div class="article-card-content">
+          <div class="article-tags">
+            <span class="tag tag-antimetodo">ANTIMÉTODO</span>
+          </div>
+          <h3>RETO Aprendiendo CHINO con El Antimétodo</h3>
+          <p class="excerpt">Explico cómo aprender chino con el Antimétodo</p>
+          <span class="read-more">Leer más →</span>
+          <p class="article-meta">Publicado: 4 de diciembre de 2026</p>
+        </div>
+      </a>
+
       <!-- Artículo: Por qué la gramática te atrasa -->
       <a href="{{ '/por-que-la-gramatica-te-atrasa' | relative_url }}" class="article-card">
         <img src="{{ '/assets/ciencia.png' | relative_url }}" alt="La neurociencia de la gramática" class="featured-image">
