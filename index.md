@@ -360,7 +360,7 @@ description: Aprende idiomas sin gramática de forma natural, divertida y eficie
         <p style="font-size:0.85em; color: #777; margin-top: 0.5rem;"><em>Paciencia, estamos construyendo algo genial...</em></p>
     </div>
      <p style="text-align: center; font-size: 0.9em; color: #888; margin-top: 3rem; border-top: 1px dashed var(--light-purple-color); padding-top: 1rem;">
-       <em>Última actualización del sitio: 4 de Diciembre del 2026</em>
+       <em>Última actualización del sitio: 4 de Diciembre del 2026 11:54pm</em>
      </p>
   </section>
 
